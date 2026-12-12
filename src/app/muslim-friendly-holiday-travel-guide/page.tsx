@@ -18,9 +18,9 @@ import {
 // Per-country versions already exist at /tours/nepal/muslim-friendly and
 // /tours/sri-lanka/muslim-friendly; this is the page above them.
 const PATH = "/muslim-friendly-holiday-travel-guide";
-const TITLE = "Muslim-Friendly Tour Packages from Malaysia | Dhesu";
+const TITLE = "Muslim Travel Packages from Malaysia from RM398";
 const DESCRIPTION =
-  "Muslim-friendly tour packages from Malaysia with halal meals and prayer stops: Kashmir, Golden Triangle, Nepal and Sri Lanka, with prices in RM.";
+  "Muslim travel from Malaysia to Bali, Sabah, Sri Lanka, Nepal, Kashmir and India, with halal dining and prayer-friendly plans. From RM398 per person.";
 
 // datePublished is when this page was first committed; dateModified is the
 // DHS-T4 copy going live.
@@ -29,7 +29,7 @@ const HEADLINE = "Muslim-Friendly Tour Packages from Malaysia";
 const HERO_IMAGE = "/images/tour-types/mosque-night-istanbul.jpg";
 
 const DATE_PUBLISHED = "2026-09-03T14:46:05+07:00";
-const DATE_MODIFIED = "2026-11-05T00:00:00+08:00";
+const DATE_MODIFIED = "2026-12-12T00:00:00+08:00";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -67,58 +67,58 @@ function cardArt(packageHref: string): Pick<TourPackage, "image" | "tag" | "tagC
 // copy's, as written.
 const packageRows: Omit<MuslimFriendlyPackage, "image" | "tag" | "tagColor">[] = [
   {
-    name: "Kashmir Super Saver",
-    nameHref: "/tours/india/kashmir/",
-    duration: "4 Days / 3 Nights",
-    price: "RM 1,088",
+    name: "5D Golden Triangle (Muslim-Friendly)",
+    nameHref: "/tours/india/",
+    duration: "5 Days",
+    price: "From RM1,388",
     inclusions:
-      "Srinagar houseboat stay, Shikara ride on Dal Lake, Gulmarg gondola base excursion, certified halal meals",
-    packageHref: "/tours/india/kashmir/4-day-super-saver/",
-  },
-  {
-    name: "North India Golden Triangle",
-    nameHref: "/tours/india/golden-triangle/",
-    duration: "5 Days / 4 Nights",
-    price: "RM 1,650",
-    inclusions:
-      "Delhi, Agra, and Jaipur; visits to Jama Masjid & Taj Mahal; designated prayer halts; private AC transport",
+      "Delhi, Agra and Jaipur with halal meals, Old Delhi and Jama Masjid, Taj Mahal at sunrise, hotel, breakfast, private vehicle and airport transfers",
     packageHref: "/tours/india/north-india/5-day-golden-triangle-muslim/",
   },
   {
-    name: "Nepal Mountain Discovery",
-    nameHref: "/tours/nepal/",
-    duration: "6 Days / 5 Nights",
-    price: "RM 2,180",
+    name: "Sabah Getaways",
+    nameHref: "/tours/malaysia/",
+    duration: "3 Days",
+    price: "From RM498",
     inclusions:
-      "Kathmandu & Pokhara valley, Himalayan viewpoint at Sarangkot, visits to local community masjids, halal-friendly dining",
+      "Bongawan River cruise, fireflies and Sky Mirror Beach from Kota Kinabalu, private driver guide, entrance fees, park permits and boat transfers",
+    packageHref: "/tours/malaysia/sabah/",
+  },
+  {
+    name: "4D Kashmir Super Saver",
+    nameHref: "/tours/india/kashmir/",
+    duration: "4 Days",
+    price: "From RM1,088",
+    inclusions:
+      "Srinagar, Mughal Gardens and a shikara ride, Dal Lake houseboat night, hotel, breakfast, private vehicle and airport transfers",
+    packageHref: "/tours/india/kashmir/4-day-super-saver/",
+  },
+  {
+    name: "Nepal Muslim-Friendly Tour",
+    nameHref: "/tours/nepal/",
+    duration: "6 Days",
+    price: "From RM2,088",
+    inclusions:
+      "Kathmandu, Bhaktapur, Nagarkot and Pokhara, Himalayan sunrise, Phewa Lake boat ride, Muslim-aware guide and halal restaurant list",
     packageHref: "/tours/nepal/kathmandu-pokhara/6-day-muslim-friendly/",
   },
   {
-    name: "Sri Lanka Hill Country Escape",
+    name: "Sri Lanka Muslim-Friendly Tour",
     nameHref: "/tours/sri-lanka/",
-    duration: "4 Days / 3 Nights",
-    price: "RM 1,420",
+    duration: "4 Days",
+    price: "From RM1,288",
     inclusions:
-      "Colombo, Kandy, and Nuwara Eliya tea estates; scenic hill railway trip; halal culinary circuit",
+      "Colombo, Pinnawala, Kandy and the tea country, halal lunches on Days 2 and 3, private tour and airport transfers",
     packageHref: "/tours/sri-lanka/nuwara-eliya/4-day-muslim-friendly/",
   },
   {
-    name: "Classic Bali Private Retreat",
+    name: "Bali Muslim-Friendly Retreat",
     nameHref: "/tours/indonesia/",
-    duration: "4 Days / 3 Nights",
-    price: "RM 1,290",
+    duration: "3 Days",
+    price: "From RM398",
     inclusions:
-      "Ubud cultural touring, private pool villa options, Tanah Lot sunset, certified halal-certified warungs",
+      "Uluwatu, Kecak dance, Jimbaran seafood and Tegalalang rice terraces, private driver guide, entrance fees and transfers",
     packageHref: "/tours/indonesia/bali/",
-  },
-  {
-    name: "Grand Kashmir & Ladakh",
-    nameHref: "/tours/india/kashmir/",
-    duration: "7 Days / 6 Nights",
-    price: "RM 3,450",
-    inclusions:
-      "Srinagar, Pahalgam, Sonamarg & Leh; historic Jama Masjid Srinagar; high-altitude scenic transfers",
-    packageHref: "/tours/india/kashmir/",
   },
 ];
 
@@ -132,33 +132,63 @@ const packages: MuslimFriendlyPackage[] = packageRows.map((row) => ({
 // the array. The same list drives the rendered FAQ and the FAQPage markup.
 const faqs: LinkedFaq[] = [
   {
-    question: "Which Muslim-friendly tour package from Malaysia is cheapest?",
+    question: "How much does a Muslim-friendly tour package from Malaysia cost?",
     answer: [
-      "Our most economical package is the 4-Day Kashmir Super Saver, starting at RM 1,088 per person (land arrangement). This itinerary covers traditional houseboat stays on Dal Lake, scenic transport across Srinagar and Gulmarg, daily halal meals, and dedicated prayer stops, delivering strong value without cutting corners on comfort.",
+      "Prices start from RM398 per person for Bali, RM498 for Sabah, RM1,088 for Kashmir, RM1,288 for Sri Lanka, RM1,388 for the India Golden Triangle and RM2,088 for Nepal.",
     ],
   },
   {
-    question: "Do your guides know prayer times and halal restaurants?",
+    question: "Which are the best Muslim-friendly destinations from Malaysia?",
     answer: [
-      "Yes. Our regional tour guides and drivers are trained to accommodate Muslim travel routines. They monitor local prayer calls, identify clean wudhu amenities, schedule prayer breaks along travel routes, and take you exclusively to verified halal restaurants, Muslim-run kitchens, or vetted vegetarian and seafood dining locations.",
+      "Sabah, Bali, Sri Lanka, Kashmir, India and Nepal are all good choices. Sabah suits a holiday within Malaysia, while Kashmir is a favourite for mountain scenery and houseboat stays.",
     ],
   },
   {
-    question: "How are Friday Jumu'ah prayers managed during our trip?",
+    question: "Are halal meals available on these tours?",
     answer: [
-      "When your tour dates cover a Friday, our operational teams align driving times to stop at accessible local central mosques. Your guide coordinates parking and drop-off to ensure sufficient time for the Khutbah and congregational prayers before continuing with the afternoon's sightseeing schedule.",
+      "Halal dining is planned around each destination, but the meals included in the price differ by package. Check the inclusions and tell us your dietary needs before booking.",
     ],
   },
   {
-    question: "Can itineraries be customized for private family or senior groups?",
+    question: "How are prayer times managed during the trip?",
     answer: [
-      "Yes. Every package listed on our hub can be converted into a bespoke private tour. We adjust walking paces, supply private multi-seater vans, arrange ground-floor hotel rooms, and incorporate specific dietary requirements upon request.",
+      "Your driver or guide plans suitable stops for solat around the day's route. On packages such as Nepal and Sri Lanka, you also receive prayer times and qiblat guidance.",
     ],
   },
   {
-    question: "What documents are required for booking?",
+    question: "Can men attend Friday prayers while travelling?",
     answer: [
-      "Malaysian passport holders must have at least six months of validity from the date of travel. Our operations team provides up-to-date guidance on destination-specific visas, electronic entry cards, and country regulations during the booking process.",
+      "Where your itinerary includes a Friday, the route can be adjusted so you can attend Jumu'ah at an accessible mosque.",
+    ],
+  },
+  {
+    question: "Which Muslim travel destination is best for families?",
+    answer: [
+      "Sabah and Sri Lanka are comfortable choices, with short travel times and halal food that is easy to find.",
+    ],
+  },
+  {
+    question: "Are Muslim-friendly packages suitable for honeymooners?",
+    answer: [
+      "Yes. Couples can choose a Dal Lake houseboat stay in Kashmir or a private pool villa in Bali.",
+    ],
+  },
+  {
+    question: "Are international flights included?",
+    answer: [
+      "No. Package prices cover land arrangements, and flights from Kuala Lumpur can be quoted separately.",
+    ],
+  },
+  {
+    question: "Can we customise a private Muslim-friendly tour?",
+    answer: [
+      "Yes. Hotel category, trip length, activities and pace can be changed for families, couples and groups.",
+    ],
+  },
+  {
+    question: "When should we book a Muslim-friendly holiday?",
+    answer: [
+      "Book 6 to 8 weeks ahead where possible, especially for school holidays and Hari Raya, when flights and hotels fill early.",
     ],
   },
 ];

@@ -266,7 +266,7 @@ export default function TourDestinationTemplate({
   data: TourPageData;
   content?: PageContent;
 }) {
-  const { meta, hero, why, zones, gettingThere, bestTime, tripLength, packages, whyBook, cta, faq } =
+  const { meta, hero, why, zones, gettingThere, bestTime, tripLength, packages, whyBook, cta, faq, extraSections } =
     data;
 
   return (
@@ -681,6 +681,100 @@ export default function TourDestinationTemplate({
           )}
         </div>
       </section>
+
+
+      {/* ── EXTRA SECTIONS — itinerary / inclusion copy from the content doc ── */}
+      {extraSections?.map((section, si) => (
+        <section key={section.heading} className={`py-12 lg:py-16 ${si % 2 ? "bg-pattern" : "bg-white"}`}>
+          <div className="max-w-7xl mx-auto px-6 lg:px-12">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="max-w-2xl mb-10">
+              <SectionLabel text={section.label} />
+              <h2 className="font-primary font-bold text-[#1a1a1a] text-4xl md:text-5xl leading-tight mb-4">
+                {section.heading}
+              </h2>
+              {section.intro && <p className="text-gray-500 text-lg leading-relaxed">{section.intro}</p>}
+            </motion.div>
+            {section.image && (
+              <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
+                className="relative h-64 md:h-96 overflow-hidden rounded-2xl mb-10">
+                <Image src={section.image} alt={section.imageAlt ?? section.heading} fill className="object-cover" sizes="100vw" />
+              </motion.div>
+            )}
+            {section.items && (
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                {section.items.map((item, i) => (
+                  <motion.div key={item.title} custom={i} initial="hidden" whileInView="visible"
+                    viewport={{ once: true, margin: "-60px" }} variants={fadeUp}
+                    className="rounded-2xl border border-gray-200 bg-white p-6">
+                    <h3 className="font-primary font-bold text-[#1a1a1a] text-lg leading-snug mb-2">
+                      {item.href ? <Link href={item.href} className="hover:text-primary">{item.title}</Link> : item.title}
+                    </h3>
+                    <p className="text-gray-600 text-[15px] leading-relaxed">{item.body}</p>
+                  </motion.div>
+                ))}
+              </div>
+            )}
+            {section.table && (
+              <div className="overflow-x-auto rounded-2xl border border-gray-200 bg-white">
+                <table className="w-full text-left">
+                  <thead>
+                    <tr className="bg-teal-light/60">
+                      {section.table.headers.map((h) => (
+                        <th key={h} className="font-primary font-bold text-[#1a1a1a] px-6 py-4">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row, i) => (
+                      <tr key={i} className="border-t border-gray-100">
+                        {row.map((cell, j) => (
+                          <td key={j} className={`px-6 py-4 text-[15px] ${j === 0 ? "font-semibold text-[#1a1a1a] whitespace-nowrap" : "text-gray-600"}`}>{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {(section.included || section.notIncluded) && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                {section.included && (
+                  <div className="rounded-2xl border border-gray-200 bg-white p-6">
+                    <h3 className="font-primary font-bold text-[#1a1a1a] text-lg mb-4">Included</h3>
+                    <ul className="space-y-3">
+                      {section.included.map((x) => (
+                        <li key={x} className="flex gap-3 text-gray-600 text-[15px] leading-relaxed">
+                          <span className="text-green-600 font-bold" aria-hidden>✓</span>{x}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {section.notIncluded && (
+                  <div className="rounded-2xl border border-gray-200 bg-white p-6">
+                    <h3 className="font-primary font-bold text-[#1a1a1a] text-lg mb-4">Not included</h3>
+                    <ul className="space-y-3">
+                      {section.notIncluded.map((x) => (
+                        <li key={x} className="flex gap-3 text-gray-600 text-[15px] leading-relaxed">
+                          <span className="text-primary font-bold" aria-hidden>✕</span>{x}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
+            {section.note && <p className="text-gray-500 mt-8 max-w-3xl leading-relaxed">{section.note}</p>}
+            {section.whatsappLabel && (
+              <div className="mt-8">
+                <a href={whatsappHref("tours")} target="_blank" rel="noopener noreferrer">
+                  <Button variant="light" showArrow size="lg">{section.whatsappLabel}</Button>
+                </a>
+              </div>
+            )}
+          </div>
+        </section>
+      ))}
 
       {/* ── FAQ — only when the hub's JSON carries approved questions ────────── */}
       {faq && faq.items.length > 0 && (

@@ -1,8 +1,8 @@
 {
   "meta": {
     "name": "India",
-    "title": "India Tour Package from Malaysia, Kerala to Kashmir | Dhesu",
-    "description": "India tour packages from Malaysia covering the Golden Triangle, Kashmir, Kerala and Varanasi. MATTA and IATA registered agent since 1988. Get a quote.",
+    "title": "India Tour Packages from Malaysia from RM398",
+    "description": "India tour packages from Malaysia from RM398 per person. Golden Triangle, Varanasi, Shimla Manali and more, with hotels, breakfast and airport transfers.",
     "slug": "india",
     "targetKeyword": "India tour package from Malaysia",
     "region": "South Asia",
@@ -1577,36 +1577,116 @@
     ]
   },
   "faq": {
+    "sectionLabel": "Questions",
     "heading": "Frequently Asked Questions",
     "items": [
       {
-        "question": "Do Malaysians need a visa to travel to India?",
-        "answer": "Yes. Malaysians apply online for an e-Tourist visa before travel. At the moment the High Commission of India in KL offers a free 30-day, double-entry e-Tourist visa until 31 December 2026. Rules change, so check the official portal before you book, and we'll guide you through the documents."
+        "question": "How much does an India tour package from Malaysia cost?",
+        "answer": "Three-day city breaks to Amritsar and Chennai start from RM398 per person. The 5 Days Golden Triangle starts from RM1,388, Shimla Manali from RM2,188 and the Buddhist Pilgrimage from RM4,688. Your final price depends on hotel category, group size and travel dates."
       },
       {
-        "question": "How much does an India tour package from Malaysia cost?",
-        "answer": "Three-day city breaks start from RM398 per person. The 5 Days Golden Triangle starts from RM1,388 per person. Longer trips cost more, and the price shifts with hotel level, travel dates and group size."
+        "question": "Which India tour package is best for first-time visitors?",
+        "answer": "The 5 day Golden Triangle tour of Delhi, Agra and Jaipur is the easiest start. It brings together Mughal monuments, the Taj Mahal at sunrise and Jaipur's forts in one comfortable loop."
       },
       {
         "question": "What is the best time to visit India from Malaysia?",
-        "answer": "October to March is the most comfortable for the Golden Triangle and most of the country. The Himalayan hills suit May to October, and Kerala works for most of the year."
+        "answer": "October to March is most comfortable for the Golden Triangle and much of the country. The Himalayan hills suit May to October, while Kerala works for most of the year."
       },
       {
-        "question": "How many days do I need for India?",
-        "answer": "Plan 5 to 7 days for one region. If it's your first time and you want a real feel for the country, 10 days is a good number."
+        "question": "How many days do I need for an India trip?",
+        "answer": "Three days is enough for one city, and five to seven days suits one region. Plan ten days or more if you want a wider look at the country."
       },
       {
-        "question": "Which India tour is best for first timers?",
-        "answer": "Most first timers pick the 5 Days Golden Triangle. It covers Delhi, Agra and Jaipur in a manageable time."
+        "question": "How long is the flight from Kuala Lumpur to India?",
+        "answer": "It takes about 4 hours to South India and around 5.5 to 6 hours to Delhi."
+      },
+      {
+        "question": "Do Malaysians need a visa for India?",
+        "answer": "Yes. Apply for an Indian e-Visa online before you travel, and check the official portal for the current fee and rules."
+      },
+      {
+        "question": "Are flights included in India tour packages?",
+        "answer": "International flights are not included. They can be added on request, so you can plan the flights and land arrangements together."
       },
       {
         "question": "Are Muslim-friendly India tours available?",
-        "answer": "We arrange halal-conscious itineraries with prayer-friendly scheduling. Tell us your requirements when you enquire and we'll plan around them."
+        "answer": "Yes. A 5-day Muslim-friendly Golden Triangle tour is available with halal meals, starting from RM1,388 per person. Tell us your dietary and prayer needs when you enquire."
       },
       {
-        "question": "Are flights included, and can I change a package?",
-        "answer": "International flights can be added on request. Hotels, activities and pace can all be adjusted, and we also do custom and group packages."
+        "question": "Does the price drop for families or bigger groups?",
+        "answer": "On many packages it does. The 3 Days Amritsar tour with 3-star hotels is RM398 per person for two adults, RM348 for four and RM298 for eight."
+      },
+      {
+        "question": "Is travel insurance included?",
+        "answer": "No. ETIQA travel insurance can be added for RM41 for 1 to 5 days, RM60 for 6 to 10 days and RM85 for 11 to 15 days."
       }
     ]
-  }
+  },
+  "extraSections": [
+    {
+      "label": "Itineraries",
+      "heading": "India Tour Itineraries from Malaysia",
+      "image": "/images/guides/india-golden-triangle-sunrise.webp",
+      "imageAlt": "The Taj Mahal at sunrise across the Yamuna river in India",
+      "items": [
+        {
+          "title": "5 Days Golden Triangle, from RM1,388",
+          "body": "See Old and New Delhi, watch the sunrise at the Taj Mahal, travel to Jaipur through Fatehpur Sikri and explore Amber Fort."
+        },
+        {
+          "title": "9 Days Shimla Manali, from RM2,188",
+          "body": "Travel from Chandigarh to Shimla, drive through Kullu Valley to Manali, and enjoy Solang Valley and the Atal Tunnel."
+        },
+        {
+          "title": "11 Days Buddhist Pilgrimage, from RM4,688",
+          "body": "Follow the Buddha's path through Bodhgaya, Rajgir, Nalanda, Vaishali, Kushinagar, Lumbini, Sravasti, Lucknow and Varanasi."
+        },
+        {
+          "title": "3 Days Varanasi, from RM698",
+          "body": "Watch the evening Ganga Aarti, take a sunrise boat ride and visit Kashi Vishwanath Temple and Sarnath."
+        },
+        {
+          "title": "3 Days Amritsar, from RM398",
+          "body": "Visit the Golden Temple and Jallianwala Bagh, then catch the evening ceremony at the Wagah border."
+        },
+        {
+          "title": "3 Days Chennai, from RM398",
+          "body": "Spend a full day with a private vehicle visiting Kapaleeshwarar Temple, Marina Beach and T Nagar."
+        },
+        {
+          "title": "3 Days Bangalore, from RM498",
+          "body": "Explore Lalbagh Botanical Garden, Bangalore Palace, Tipu Sultan's Summer Palace and Commercial Street."
+        },
+        {
+          "title": "3 Days Hyderabad, from RM498",
+          "body": "See Charminar, Golconda Fort, the Qutb Shahi Tombs and Chowmahalla Palace, with time for pearl shopping."
+        },
+        {
+          "title": "3 Days Shirdi, from RM588",
+          "body": "Have darshan at the Sai Baba Samadhi Mandir, visit Dwarkamai and Chavadi, and travel to Shani Shingnapur."
+        }
+      ],
+      "note": "Prices are per person on twin sharing with 3-star hotels, and our team can confirm the rate for your travel dates before you book your flights.",
+      "whatsappLabel": "Plan My India Trip"
+    },
+    {
+      "label": "Inclusions",
+      "heading": "What's Included in Our India Tour Packages",
+      "included": [
+        "Hotel stay",
+        "Daily breakfast",
+        "Private vehicle and driver guide",
+        "Return airport transfers",
+        "Sightseeing in your itinerary"
+      ],
+      "notIncluded": [
+        "International flights",
+        "India visa charges",
+        "Travel insurance",
+        "Entrance fees, unless stated",
+        "Lunches and dinners, unless stated",
+        "Personal expenses and tips"
+      ]
+    }
+  ]
 }

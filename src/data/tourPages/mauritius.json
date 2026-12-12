@@ -1,8 +1,8 @@
 {
   "meta": {
     "name": "Mauritius",
-    "title": "Mauritius Holiday Package from Malaysia | Dhesu Travel & Tours",
-    "description": "Luxury beach resorts and island romance. Mauritius packages from Malaysia with Dhesu Travel, a Malaysian travel agent since 1988.",
+    "title": "Mauritius Honeymoon Package from Malaysia",
+    "description": "Plan a Mauritius honeymoon from Malaysia with resort stays, airport transfers and romantic experiences. Get a personalised quote from Dhesu.",
     "slug": "mauritius",
     "targetKeyword": "mauritius honeymoon package malaysia",
     "region": "Indian Ocean",
@@ -10,53 +10,71 @@
   },
   "hero": {
     "badge": "Island Luxury for Couples",
-    "headline": "Mauritius Holiday Packages",
-    "headlineAccent": "From Malaysia.",
-    "body": "Luxury beach resorts and island romance in the Indian Ocean. Mauritius itineraries are being finalised — tell us your dates and we will build one around them.",
+    "headline": "Mauritius Honeymoon Package",
+    "headlineAccent": "from Malaysia",
+    "body": "Quiet lagoons, white beaches and long evenings for two. We build your Mauritius honeymoon around your dates, resort style and budget.",
     "bgImage": "/images/guides/mauritius-resort-garden.jpg",
     "stats": [
-      { "value": "Since 1988", "label": "Planning Malaysian Holidays" },
-      { "value": "IATA & MATTA", "label": "Licensed and Accredited" }
-    ]
+      {
+        "value": "Since 1988",
+        "label": "Planning Malaysian Holidays"
+      },
+      {
+        "value": "IATA & MATTA",
+        "label": "Licensed and Accredited"
+      }
+    ],
+    "h1": "Mauritius Honeymoon Package from Malaysia"
   },
   "why": {
     "sectionLabel": "Why Mauritius",
     "heading": "Why Mauritius Is a Top Honeymoon Destination",
-    "subheading": "Section outline taken from the approved draft; the supporting copy is still to be written.",
+    "subheading": "Mauritius suits couples who want to slow down, with private beaches, catamaran cruises, couples' spas and dinners on the sand. The flight from Malaysia takes around 8 to 9 hours, a key point when weighing Mauritius against Bali or Europe for a honeymoon, so plan at least five days.",
     "highlights": [
       {
         "icon": "wave",
         "title": "Choosing the Right Coast",
-        "body": "Draft section pending. See the Mauritius draft in content-document/destinations-europe/.",
+        "body": "The west is calm with lovely sunsets, the east is secluded, the north is lively and the south is rugged.",
         "image": "/images/guides/trou-aux-cerfs.jpg",
-        "places": ["North Coast", "West Coast", "East Coast"]
+        "places": [
+          "North Coast",
+          "West Coast",
+          "East Coast"
+        ]
       },
       {
         "icon": "temple",
         "title": "What to Look for in a Resort",
-        "body": "Draft section pending. See the Mauritius draft in content-document/destinations-europe/.",
+        "body": "Look for a beachfront room or villa, a half-board or all-inclusive plan and an adults-only area. Some resorts also offer honeymoon upgrades or experiences.",
         "image": "/images/guides/mauritius-resort-pool.jpg",
-        "places": ["Beachfront", "Private Villas", "Spa"]
+        "places": [
+          "Beachfront",
+          "Private Villas",
+          "Spa"
+        ]
       },
       {
         "icon": "food",
         "title": "Island Life and Practical Tips",
-        "body": "Draft section pending. See the Mauritius draft in content-document/destinations-europe/.",
+        "body": "English and French are widely understood, and the island's small size makes day trips easy, which gives you more freedom while planning your Mauritius honeymoon around any coast.",
         "image": "/images/guides/caudan-waterfront.jpg",
-        "places": ["Local Cuisine", "Island Tours"]
+        "places": [
+          "Local Cuisine",
+          "Island Tours"
+        ]
       }
     ]
   },
   "zones": {
     "sectionLabel": "Mauritius Coasts",
     "heading": "Where to Stay and Why",
-    "subheading": "Coast list taken from the approved draft; descriptions are still to be written.",
+    "subheading": "Four coasts, four moods. Pick the one that fits your honeymoon style.",
     "areas": [
       {
         "name": "North Coast",
         "tag": "Lively",
         "tagColor": "orange",
-        "description": "Draft description pending.",
+        "description": "A popular resort area with nightlife nearby.",
         "image": "/images/guides/model-ship-museum.jpg",
         "vibe": "Sociable"
       },
@@ -64,7 +82,7 @@
         "name": "West Coast",
         "tag": "Sunsets",
         "tagColor": "red",
-        "description": "Draft description pending.",
+        "description": "Calmer water, striking sunsets and water sports.",
         "image": "/images/guides/fort-adelaide-port-louis.jpg",
         "vibe": "Scenic"
       },
@@ -72,23 +90,31 @@
         "name": "East Coast",
         "tag": "Secluded",
         "tagColor": "teal",
-        "description": "Draft description pending.",
+        "description": "Quieter resorts for couples who want privacy.",
         "image": "/images/guides/mauritius-colonial-dusk.jpg",
         "vibe": "Quiet"
+      },
+      {
+        "name": "South Coast",
+        "tag": "Rugged",
+        "tagColor": "purple",
+        "description": "Rugged scenery and fewer tourists for nature lovers.",
+        "image": "/images/guides/mauritius-south-coast.webp",
+        "vibe": "Natural"
       }
     ]
   },
   "bestTime": {
     "sectionLabel": "When to Go",
     "heading": "Best Time to Visit Mauritius",
-    "body": "Seasonal guidance is still to be written. See the Mauritius draft in content-document/destinations-europe/.",
+    "body": "May to November is the cooler, drier season and the most favoured time for a honeymoon.",
     "seasons": [
       {
         "name": "Dry Season",
         "months": "May to November",
         "badge": "Most Popular",
         "badgeColor": "red",
-        "description": "Draft description pending.",
+        "description": "The cooler, drier season and the most favoured time for a honeymoon.",
         "icon": "sun"
       },
       {
@@ -96,38 +122,38 @@
         "months": "December to April",
         "badge": "Warmer Sea",
         "badgeColor": "blue",
-        "description": "Draft description pending.",
+        "description": "Warmer and more humid, with a higher chance of cyclones from January to April.",
         "icon": "rain"
       }
     ]
   },
   "tripLength": {
     "sectionLabel": "How Long to Go",
-    "heading": "Suggested Trip Length",
+    "heading": "How Long to Stay",
     "options": [
       {
         "days": "5-6 Days",
         "label": "Resort Stay",
-        "description": "Draft description pending."
+        "description": "A short honeymoon with beach time and one excursion."
       },
       {
         "days": "7-8 Days",
         "label": "Resort and Island Tours",
-        "description": "Draft description pending.",
+        "description": "The most popular choice, balancing rest and sightseeing.",
         "recommended": true
       },
       {
         "days": "10+ Days",
         "label": "Two Coasts",
-        "description": "Draft description pending."
+        "description": "Enough time to stay on two coasts."
       }
     ]
   },
   "packages": {
     "sectionLabel": "Mauritius Packages",
-    "heading": "Start With the Mauritius Travel Guide",
-    "subheading": "Our Mauritius planning guide is ready now. The itineraries are being finalised \u2014 tell us your dates and we will build one around them.",
-    "ctaNote": "Every Mauritius itinerary is planned around your dates, budget and pace.",
+    "heading": "Mauritius Honeymoon Packages",
+    "subheading": "Your price is calculated from your travel dates, resort category and number of nights. You receive a written quote showing inclusions and cancellation terms before you pay.",
+    "ctaNote": "Every Mauritius honeymoon is planned around your dates, budget and pace.",
     "items": []
   },
   "whyBook": {
@@ -158,8 +184,93 @@
     ]
   },
   "cta": {
-    "heading": "Plan Your Mauritius Trip",
+    "heading": "Get a Mauritius Quote",
     "subheading": "Tell us your dates and the kind of resort you have in mind. We will take care of the rest.",
     "bgImage": "/images/guides/mauritius-resort-garden.jpg"
+  },
+  "extraSections": [
+    {
+      "label": "Sample Itinerary",
+      "heading": "Sample 7-Day Mauritius Honeymoon Itinerary",
+      "table": {
+        "headers": [
+          "Day",
+          "Plan"
+        ],
+        "rows": [
+          [
+            "1 to 3",
+            "Resort and beach time"
+          ],
+          [
+            "4",
+            "Île aux Cerfs boat trip or catamaran cruise"
+          ],
+          [
+            "5",
+            "Chamarel Seven Coloured Earths and a south coast drive"
+          ],
+          [
+            "6 to 7",
+            "Spa, private dining and a relaxed finish"
+          ]
+        ]
+      },
+      "included": [
+        "Accommodation in your chosen resort category",
+        "Airport transfers",
+        "Selected honeymoon experiences, such as a private dinner, spa treatment or excursion",
+        "A flexible itinerary"
+      ],
+      "intro": "What's Included",
+      "note": "Mauritius Honeymoon Package Price: your price is calculated from your travel dates, resort category and number of nights. You receive a written quote showing inclusions and cancellation terms before you pay.",
+      "whatsappLabel": "Get Today's Price"
+    }
+  ],
+  "faq": {
+    "sectionLabel": "Questions",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How much does a Mauritius honeymoon package from Malaysia cost?",
+        "answer": "The cost depends on your travel dates, resort category, length of stay and the experiences you choose. Dhesu prepares a written quote for each couple, so you can see what is covered before paying."
+      },
+      {
+        "question": "How many days are enough for a Mauritius honeymoon?",
+        "answer": "Seven days is the common choice, with time for both resort relaxation and sightseeing. Five days works for a short break, while ten or more lets you enjoy two coasts."
+      },
+      {
+        "question": "What is the best time to visit Mauritius for a honeymoon?",
+        "answer": "May to November is cooler and drier, which makes it the favoured season for beach days and excursions."
+      },
+      {
+        "question": "Which coast of Mauritius is best for honeymooners?",
+        "answer": "Choose the east for privacy, the west for sunsets, the north for nightlife and the south for natural scenery."
+      },
+      {
+        "question": "What is included in a Mauritius honeymoon package?",
+        "answer": "A package typically covers resort accommodation, airport transfers, selected honeymoon experiences and a flexible itinerary. Your quote lists the exact inclusions."
+      },
+      {
+        "question": "How long is the flight from Malaysia to Mauritius?",
+        "answer": "The journey is around 8 to 9 hours."
+      },
+      {
+        "question": "Can we book an all-inclusive Mauritius honeymoon resort?",
+        "answer": "Many resorts offer all-inclusive or half-board plans. Share your preference when you ask for a quote."
+      },
+      {
+        "question": "What are the most romantic things to do in Mauritius?",
+        "answer": "Couples often enjoy private beach dinners, sunset catamaran cruises, couples' spa treatments, Île aux Cerfs and the Chamarel Seven Coloured Earths."
+      },
+      {
+        "question": "Is Mauritius or Bali better for a honeymoon?",
+        "answer": "Mauritius wins on seclusion and resort luxury, while a private Bali holiday suits couples who want a shorter flight and a smaller budget."
+      },
+      {
+        "question": "How early should we book our honeymoon?",
+        "answer": "Book several months ahead, especially around peak wedding season, because popular Mauritius resorts fill quickly."
+      }
+    ]
   }
 }
