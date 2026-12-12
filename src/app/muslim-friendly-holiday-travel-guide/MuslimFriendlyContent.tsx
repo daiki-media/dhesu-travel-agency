@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { whatsappHref } from "@/src/lib/whatsapp";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { SectionLabel } from "@/src/components/tours/TourDestinationTemplate";
@@ -216,7 +217,7 @@ export default function MuslimFriendlyContent({
       {/* ── PACKAGES AND PRICES ───────────────────────────────────────────── */}
       <Section
         label="Packages"
-        heading="Muslim-Friendly Holiday Packages and Prices 2026/27"
+        heading="Muslim Travel Malaysia: Packages and Prices 2026/27"
         className="bg-white"
       >
         <p className={`${BODY} max-w-3xl mb-8`}>
@@ -287,6 +288,77 @@ export default function MuslimFriendlyContent({
             </Bullet>
           ))}
         </ul>
+      </Section>
+
+      {/* ── DESTINATIONS, ITINERARIES AND INCLUSIONS (DHE-501) ───────────── */}
+      <Section
+        label="Destinations"
+        heading="Muslim-Friendly Destinations, Itineraries and Inclusions"
+        className="bg-teal-light/40"
+      >
+        <div className="relative h-64 md:h-96 overflow-hidden rounded-2xl mb-10">
+          <Image
+            src="/images/guides/muslim-friendly-dal-lake.webp"
+            alt="A Malaysian Muslim family enjoying a Dal Lake houseboat view in Kashmir"
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {[
+            {
+              title: "Nepal: 6 days, from RM2,088",
+              itinerary: "This Muslim-friendly Nepal tour covers Kathmandu, Bhaktapur, Nagarkot and Pokhara, with a Himalayan sunrise and a boat ride on Phewa Lake.",
+              included: "5 hotel nights, breakfast, private vehicle, Muslim-aware guide, airport transfers and a halal restaurant list.",
+              halal: "Thamel and Lazimpat have halal kitchens, and you receive prayer times and the nearest masjid for each stay.",
+            },
+            {
+              title: "Sri Lanka: 4 days, from RM1,288",
+              itinerary: "Families get Colombo, Pinnawala, Kandy and the tea country in one 4 day Sri Lanka holiday.",
+              included: "3 hotel nights, breakfast, halal lunches on Days 2 and 3, private tour and airport transfers.",
+              halal: "Halal food is easy to find in Colombo and Kandy, and your guide plans around prayer times.",
+            },
+            {
+              title: "India Golden Triangle: 5 days, from RM1,388",
+              itinerary: "The Delhi, Agra and Jaipur route with halal meals takes in Old Delhi, the Taj Mahal at sunrise and the Pink City.",
+              included: "Hotel, breakfast, private vehicle with driver guide, airport transfers and halal meals.",
+              halal: "Old Delhi around Jama Masjid has many halal eateries.",
+            },
+            {
+              title: "Kashmir: 4 days, from RM1,088",
+              itinerary: "Enjoy Srinagar, the Mughal Gardens and a shikara ride during a Kashmir break with a Dal Lake houseboat night.",
+              included: "Hotel and houseboat stay, breakfast, private vehicle and airport transfers.",
+              halal: "Kashmir is a Muslim-majority region, so halal food and prayer spaces are easy to find.",
+            },
+            {
+              title: "Bali: from RM398",
+              itinerary: "The 3-day option among our private Bali packages covers Uluwatu, a Kecak dance, Jimbaran seafood and the Tegalalang rice terraces.",
+              included: "Private driver guide, vehicle, entrance fees and transfers.",
+              halal: "Halal meals can be arranged on request, with flexible stops for solat.",
+            },
+            {
+              title: "Sabah: from RM498",
+              itinerary: "Our shortest Sabah holiday from Kota Kinabalu includes the Bongawan River cruise, fireflies and Sky Mirror Beach.",
+              included: "Private driver guide, vehicle, entrance fees, park permits and boat transfers in the itinerary.",
+              halal: "Halal meals are standard, and mosques are easy to reach.",
+            },
+          ].map((dest) => (
+            <div key={dest.title} className="rounded-2xl border border-gray-200 bg-white p-6">
+              <h3 className="font-primary font-bold text-teal-navy text-lg leading-snug mb-3">
+                {dest.title}
+              </h3>
+              <p className={`${BODY} mb-3`}><strong>Itinerary:</strong> {dest.itinerary}</p>
+              <p className={`${BODY} mb-3`}><strong>Included:</strong> {dest.included}</p>
+              <p className={BODY}><strong>Halal and prayer:</strong> {dest.halal}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-10">
+          <a href={whatsappHref("tours")} target="_blank" rel="noopener noreferrer">
+            <Button variant="light" showArrow size="lg">Plan My Muslim-Friendly Trip</Button>
+          </a>
+        </div>
       </Section>
 
       {/* ── WHY DHESU ─────────────────────────────────────────────────────── */}

@@ -215,6 +215,24 @@ export interface TourPageData {
    * as FAQPage markup by the route — so only add questions that should be
    * visible on the page. Absent on hubs whose FAQ copy has not been approved.
    */
+  /**
+   * Optional prose blocks rendered after the packages and before the FAQ:
+   * itinerary lists, day-by-day tables, included/not-included lists. Copy
+   * comes from the destination's content document (e.g. DHE-501).
+   */
+  extraSections?: {
+    label: string;
+    heading: string;
+    intro?: string;
+    image?: string;
+    imageAlt?: string;
+    items?: { title: string; body: string; href?: string }[];
+    table?: { headers: string[]; rows: string[][] };
+    included?: string[];
+    notIncluded?: string[];
+    note?: string;
+    whatsappLabel?: string;
+  }[];
   faq?: {
     sectionLabel?: string;
     heading?: string;
