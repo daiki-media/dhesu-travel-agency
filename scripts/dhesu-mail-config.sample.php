@@ -12,4 +12,7 @@ return [
     'to' => ['info@travel.dhesu.com', 'tours@travel.dhesu.com'],
     'cc' => ['seo@daikimedia.com'],
     'allowed_origins' => ['https://dhesu.com'],
+    // GHL inbound webhook (Dhesu Sales Funnel workflow). Secret: paste the real
+    // URL only in the server copy, never in git. Leave empty to switch it off.
+    'ghl_webhook_url' => '',
 ];

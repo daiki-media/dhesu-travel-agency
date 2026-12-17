@@ -152,7 +152,59 @@ try {
     respond(502, ['ok' => false, 'error' => 'We could not send your enquiry right now.']);
 }
 
+// GHL webhook (Ahmad's brief, 17 Dec 2026): after the email, send the enquiry
+// to the Dhesu GoHighLevel workflow so it becomes a contact and an opportunity.
+// Spam never gets here (honeypot and fill-time exit above). One call, no retry,
+// 5 s timeout, failures only logged, so the visitor is never blocked.
+sendToGhl($config, $source, $name, $email, $phone, $topic, $page, $details);
+
 respond(200, ['ok' => true]);
+
+function sendToGhl(array $c, string $source, string $name, string $email, string $phone, string $topic, string $page, array $details): void
+{
+    // The URL is a secret: it lives in dhesu-mail-config.php on the server
+    // ('ghl_webhook_url') or the DHESU_GHL_WEBHOOK_URL environment value.
+    $url = (string) ($c['ghl_webhook_url'] ?? getenv('DHESU_GHL_WEBHOOK_URL') ?: '');
+    if ($url === '' || !function_exists('curl_init')) {
+        return;
+    }
+
+    // The Custom Itinerary page reuses the package form with this topic.
+    $isItinerary = $topic === 'Custom Itinerary Request';
+    $formType = $isItinerary ? 'itinerary' : $source;
+
+    // Contact Us sends its own keys (Departure date, Travellers).
+    $payload = [
+        'form_type' => $formType,
+        'name' => $name,
+        'email' => $email,
+        'phone' => $phone,
+        'package_name' => $topic !== '' ? $topic : 'General enquiry',
+        'page_url' => $page,
+        'travel_date' => $details['Travel date'] ?? $details['Departure date'] ?? '',
+        'adults' => $details['Adults'] ?? $details['Travellers'] ?? '',
+        'children_with_bed' => $details['Children (with bed)'] ?? '',
+        'children_no_bed' => $details['Children (no bed)'] ?? '',
+        'hotel_tier' => $details['Hotel preference'] ?? '',
+        'message' => $details['Message'] ?? '',
+    ];
+
+    $ch = curl_init($url);
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+        CURLOPT_POSTFIELDS => json_encode($payload),
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 5,
+        CURLOPT_CONNECTTIMEOUT => 3,
+    ]);
+    $result = @curl_exec($ch);
+    $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+    if ($result === false || $status < 200 || $status >= 300) {
+        error_log('send-enquiry: GHL webhook failed (' . ($result === false ? curl_error($ch) : 'HTTP ' . $status) . ')');
+    }
+    curl_close($ch);
+}
 
 function encodeHeader(string $text): string
 {
