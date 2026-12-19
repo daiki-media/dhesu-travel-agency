@@ -10,6 +10,7 @@ import ArrowRight from "@/src/components/icons/ArrowRight";
 import FaqSection from "@/src/components/FaqSection";
 import LinkedText from "@/src/components/LinkedText";
 import HubSections from "@/src/components/tours/HubSections";
+import { faqAnswerText, type FaqAnswer } from "@/src/data/linkedFaq";
 import type { PageContent } from "@/src/data/pageContent";
 import type {
   TourPageData,
@@ -235,6 +236,49 @@ function ZoneCard({ area, index }: { area: TourZone; index: number }) {
   );
 }
 
+// ─── Copy with optional inline links ───────────────────────────────────────────
+function AnswerText({ value }: { value: FaqAnswer }) {
+  return typeof value === "string" ? <>{value}</> : <LinkedText parts={value} />;
+}
+
+// ─── Copy Table ────────────────────────────────────────────────────────────────
+/** Scrolls sideways inside its own frame on a phone once it has 3+ columns. */
+function HubTable({ headers, rows }: { headers: string[]; rows: FaqAnswer[][] }) {
+  const wide = headers.length > 2;
+  const hasLongCopy = rows.some((row) => row.some((c) => faqAnswerText(c).length > 40));
+  return (
+    <div className="overflow-x-auto rounded-2xl border border-gray-200 bg-white">
+      <table
+        className={`w-full text-left ${wide ? (hasLongCopy ? "min-w-[760px]" : "min-w-[560px]") : ""}`}
+      >
+        <thead>
+          <tr className="bg-teal-light/60">
+            {headers.map((h) => (
+              <th key={h} className="font-primary font-bold text-[#1a1a1a] px-4 sm:px-6 py-4">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, i) => (
+            <tr key={i} className="border-t border-gray-100">
+              {row.map((cell, j) => (
+                <td
+                  key={j}
+                  className={`px-4 sm:px-6 py-4 text-[15px] align-top ${
+                    j === 0 ? "font-semibold text-[#1a1a1a]" : "text-gray-600"
+                  } ${faqAnswerText(cell).length <= 12 ? "whitespace-nowrap" : ""}`}
+                >
+                  <AnswerText value={cell} />
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 // ─── Why Highlight Card ────────────────────────────────────────────────────────
 function HighlightCard({ item, index }: { item: TourHighlight; index: number }) {
   return (
@@ -257,7 +301,9 @@ function HighlightCard({ item, index }: { item: TourHighlight; index: number }) 
       </div>
       <div className="p-6">
         <h3 className="font-primary font-bold text-[#1a1a1a] text-xl mb-3">{item.title}</h3>
-        <p className="text-gray-600 text-sm leading-relaxed mb-4">{item.body}</p>
+        <p className="text-gray-600 text-sm leading-relaxed mb-4">
+          <AnswerText value={item.body} />
+        </p>
         <div className="flex flex-wrap gap-2">
           {item.places.map((place) => (
             <span
@@ -350,7 +396,7 @@ export default function TourDestinationTemplate({
                 >
                   {hero.h1}
                 </motion.h1>
-                {hero.subheadingTag === "h2" ? (
+                {!hero.headline ? null : hero.subheadingTag === "h2" ? (
                   <motion.h2
                     initial={{ opacity: 0, y: 28 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -683,6 +729,24 @@ export default function TourDestinationTemplate({
             <p className="text-gray-500 text-lg max-w-2xl mx-auto">{packages.subheading}</p>
           </motion.div>
 
+          {packages.tables && (
+            <div className="space-y-12">
+              {packages.tables.map((table) => (
+                <div key={table.heading}>
+                  <h3 className="font-primary font-bold text-[#1a1a1a] text-2xl leading-tight mb-5">
+                    {table.heading}
+                  </h3>
+                  <HubTable headers={table.headers} rows={table.rows} />
+                </div>
+              ))}
+              {packages.tablesNote && (
+                <p className="text-gray-600 text-[15px] max-w-3xl leading-relaxed">
+                  <AnswerText value={packages.tablesNote} />
+                </p>
+              )}
+            </div>
+          )}
+
           {/* Cards grid — preview the first 6, full list lives on /all-packages */}
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7">
             {packages.items.slice(0, 6).map((pkg, i) => (
@@ -730,6 +794,14 @@ export default function TourDestinationTemplate({
               </h2>
               {section.intro && <p className="text-gray-500 text-lg leading-relaxed">{section.intro}</p>}
             </motion.div>
+            {section.table && (
+              <div className={section.tableNote || section.items ? "mb-10" : ""}>
+                <HubTable headers={section.table.headers} rows={section.table.rows} />
+                {section.tableNote && (
+                  <p className="text-gray-600 text-[15px] mt-5 max-w-3xl leading-relaxed">{section.tableNote}</p>
+                )}
+              </div>
+            )}
             {section.image && (
               <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
                 className="relative h-64 md:h-96 overflow-hidden rounded-2xl mb-10">
@@ -750,27 +822,10 @@ export default function TourDestinationTemplate({
                 ))}
               </div>
             )}
-            {section.table && (
-              <div className="overflow-x-auto rounded-2xl border border-gray-200 bg-white">
-                <table className="w-full text-left">
-                  <thead>
-                    <tr className="bg-teal-light/60">
-                      {section.table.headers.map((h) => (
-                        <th key={h} className="font-primary font-bold text-[#1a1a1a] px-6 py-4">{h}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {section.table.rows.map((row, i) => (
-                      <tr key={i} className="border-t border-gray-100">
-                        {row.map((cell, j) => (
-                          <td key={j} className={`px-6 py-4 text-[15px] ${j === 0 ? "font-semibold text-[#1a1a1a] whitespace-nowrap" : "text-gray-600"}`}>{cell}</td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+            {section.listsHeading && (
+              <h3 className="font-primary font-bold text-[#1a1a1a] text-2xl leading-tight mt-8">
+                {section.listsHeading}
+              </h3>
             )}
             {(section.included || section.notIncluded) && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
@@ -803,7 +858,14 @@ export default function TourDestinationTemplate({
             {section.note && <p className="text-gray-500 mt-8 max-w-3xl leading-relaxed">{section.note}</p>}
             {section.whatsappLabel && (
               <div className="mt-8">
-                <a href={whatsappHref("tours")} target="_blank" rel="noopener noreferrer">
+                <a
+                  href={whatsappHref(
+                    "tours",
+                    section.whatsappPackage && `Package: ${section.whatsappPackage}.`,
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button variant="light" showArrow size="lg">{section.whatsappLabel}</Button>
                 </a>
               </div>

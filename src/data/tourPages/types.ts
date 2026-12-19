@@ -13,7 +13,8 @@ export interface TourStat {
 export interface TourHighlight {
   icon: string;
   title: string;
-  body: string;
+  /** Plain text, or text with inline links ({ text, href } parts). */
+  body: FaqAnswer;
   image: string;
   places: string[];
 }
@@ -140,7 +141,8 @@ export interface TourPageData {
     /**
      * The SEO h1, when the page has one (DHS-T3). With it set, `headline` +
      * `headlineAccent` stay on screen as a sub-heading paragraph under the h1;
-     * without it they are the h1, as before.
+     * without it they are the h1, as before. Leave both empty to show the h1
+     * alone (DHE-601, Mauritius).
      */
     h1?: string;
     /**
@@ -197,6 +199,13 @@ export interface TourPageData {
     sectionLabel: string;
     heading: string;
     subheading: string;
+    /**
+     * Optional comparison tables between the section intro and the cards, for a
+     * hub that quotes on request instead of listing prices (DHE-601, Mauritius).
+     */
+    tables?: { heading: string; headers: string[]; rows: FaqAnswer[][] }[];
+    /** Paragraph under those tables. */
+    tablesNote?: FaqAnswer;
     ctaNote: string;
     items: TourPackage[];
     viewAllPackage?: {
@@ -227,11 +236,17 @@ export interface TourPageData {
     image?: string;
     imageAlt?: string;
     items?: { title: string; body: string; href?: string }[];
-    table?: { headers: string[]; rows: string[][] };
+    /** Rendered straight after the heading and intro. */
+    table?: { headers: string[]; rows: FaqAnswer[][] };
+    tableNote?: string;
+    /** Heading directly above the included / not-included lists. */
+    listsHeading?: string;
     included?: string[];
     notIncluded?: string[];
     note?: string;
     whatsappLabel?: string;
+    /** Named in the button's prefilled message as "Package: …". */
+    whatsappPackage?: string;
   }[];
   faq?: {
     sectionLabel?: string;

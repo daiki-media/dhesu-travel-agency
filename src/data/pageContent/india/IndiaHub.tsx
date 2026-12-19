@@ -9,9 +9,11 @@ const BODY = "text-gray-600 text-[15px] leading-relaxed";
 
 const packages: [string, string, string, string, string][] = [
   ["5 Days Golden Triangle", "/tours/india/north-india/5-day-golden-triangle/", "First trip to India", "Delhi, Agra, Jaipur, Taj Mahal", "RM1,388"],
-  ["9 Days Shimla Manali", "/tours/india/north-india/9-day-shimla-manali/", "Hills and snow", "Shimla, Manali, mountain roads", "See package page"],
-  ["11 Days Buddhist Pilgrimage", "/tours/india/north-india/11-day-buddhist-pilgrimage/", "Pilgrims", "Buddhist sites across North India", "See package page"],
-  ["3 Days Varanasi Ganga Aarti", "/tours/india/north-india/3-day-varanasi-ganga-aarti/", "Spiritual short break", "Dawn boat ride, evening Ganga Aarti", "See package page"],
+  ["5 Days Golden Triangle (Muslim Friendly)", "/tours/india/north-india/5-day-golden-triangle-muslim/", "Halal meals and prayer-friendly stops", "Delhi, Agra, Jaipur, Jama Masjid, Taj Mahal", "RM1,388"],
+  ["4 Days Kashmir Super Saver", "/tours/india/kashmir/4-day-super-saver/", "Couples and first-timers", "Dal Lake houseboat, shikara ride, Mughal gardens", "RM1,088"],
+  ["9 Days Shimla Manali", "/tours/india/north-india/9-day-shimla-manali/", "Hills and snow", "Shimla, Manali, mountain roads", "RM2,188"],
+  ["11 Days Buddhist Pilgrimage", "/tours/india/north-india/11-day-buddhist-pilgrimage/", "Pilgrims", "Buddhist sites across North India", "RM4,688"],
+  ["3 Days Varanasi Ganga Aarti", "/tours/india/north-india/3-day-varanasi-ganga-aarti/", "Spiritual short break", "Dawn boat ride, evening Ganga Aarti", "RM698"],
   ["3 Days Amritsar", "/tours/india/north-india/3-day-amritsar-golden-temple/", "Culture and faith", "Golden Temple, Wagah Border", "RM398"],
   ["3 Days Chennai Super Saver", "/tours/india/south-india/3-day-chennai-super-saver/", "Budget city break", "Chennai, Mahabalipuram temples", "RM398"],
   ["3 Days Bangalore Highlights", "/tours/india/south-india/3-day-bangalore-highlights/", "Easy first trip", "Lalbagh, Bangalore Palace, Tipu Sultan Fort", "RM498"],
@@ -125,7 +127,7 @@ export function IndiaHubBody() {
             {
               label: "Visa",
               detail:
-                "Malaysians need a visa for India. Right now the High Commission of India in Kuala Lumpur offers a free 30-day, double-entry e-Tourist visa, applied for online, valid until 31 December 2026. Apply before you fly.",
+                "Malaysians need a visa for India and apply online for an e-Visa before travel. The High Commission of India in Kuala Lumpur currently offers a free 30-day, double-entry e-Tourist visa, confirmed until 31 December 2026. For travel from 1 January 2027, check the fee and rules on the official India e-Visa portal when you apply. Our team guides you through the documents with every booking.",
             },
             {
               label: "Best time to go",
@@ -164,9 +166,12 @@ export function IndiaHubBody() {
             <strong>Pilgrims:</strong> Varanasi, Amritsar, Shirdi and the Buddhist circuit.
           </Bullet>
           <Bullet>
-            <strong>Muslim travellers:</strong> read our{" "}
-            <L href="/muslim-friendly-holiday-travel-guide/">Muslim-friendly holiday guide</L>, then
-            tell us your needs when you enquire.
+            <strong>Muslim travellers:</strong> the Muslim-friendly Golden Triangle with halal
+            meals and the Kashmir Super Saver are both part of our{" "}
+            <L href="/muslim-friendly-holiday-travel-guide/">
+              Muslim-friendly holiday packages from Malaysia
+            </L>
+            .
           </Bullet>
           <Bullet>
             <strong>Companies and big groups:</strong> see{" "}
@@ -182,6 +187,27 @@ export function IndiaHubBody() {
           Not sure where to begin? Our{" "}
           <L href="/tours/india/india-tour-travel-guide-2026/">India travel guide 2026</L> explains how
           the regions differ and how much time each one needs.
+        </p>
+      </Section>
+
+      <Section label="Halal Travel" heading="Halal Food and Prayer on India Tours">
+        <p className={BODY}>
+          Halal food is easy to find across North India. The{" "}
+          <L href="/tours/india/north-india/5-day-golden-triangle-muslim/">
+            5 Days Golden Triangle Muslim Friendly package
+          </L>{" "}
+          is one of our{" "}
+          <L href="/muslim-friendly-holiday-travel-guide/">
+            Muslim-friendly holiday packages from Malaysia
+          </L>{" "}
+          and arranges halal meals at each stop in Delhi, Agra and Jaipur, with daily halal breakfast
+          included. Lunches and dinners are paid separately unless stated, and the team can arrange
+          halal options for them on request. Old Delhi around Jama Masjid has many halal eateries,
+          and the route also takes in the great mosque at Fatehpur Sikri. Kashmir is a
+          Muslim-majority region where halal food and prayer facilities are easy to find, and the{" "}
+          <L href="/tours/india/kashmir/4-day-super-saver/">4 Days Kashmir Super Saver</L>{" "}
+          includes a night on a Dal Lake houseboat and a visit to Jamia Masjid in Srinagar&rsquo;s old city. On
+          both trips your driver guide plans stops around prayer times.
         </p>
       </Section>
 
@@ -207,7 +233,7 @@ export function IndiaHubClosing() {
       body="Ready to plan? Get your India quote or message us on WhatsApp."
       actions={[
         { label: "Get your India quote", href: "/contact-us/#free-quote" },
-        { label: "WhatsApp", href: whatsappHref("tours") },
+        { label: "WhatsApp", href: whatsappHref("tours", "Package: India tour packages.") },
       ]}
       image="/images/gallery/12336.jpg"
     />

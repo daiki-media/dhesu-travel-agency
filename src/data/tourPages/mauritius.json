@@ -10,9 +10,9 @@
   },
   "hero": {
     "badge": "Island Luxury for Couples",
-    "headline": "Mauritius Honeymoon Package",
-    "headlineAccent": "from Malaysia",
-    "body": "Quiet lagoons, white beaches and long evenings for two. We build your Mauritius honeymoon around your dates, resort style and budget.",
+    "headline": "",
+    "headlineAccent": "",
+    "body": "Quiet lagoons, white beaches and long evenings for two. Every Mauritius honeymoon is built around your dates, resort category and budget, and you receive a written quote showing inclusions and cancellation terms before you pay.",
     "bgImage": "/images/guides/mauritius-resort-garden.jpg",
     "stats": [
       {
@@ -35,7 +35,17 @@
         "text": "weighing Mauritius against Bali or Europe",
         "href": "/tours/mauritius/honeymoon-holiday-guide-2026/"
       },
-      " for a honeymoon, so plan at least five days."
+      " for a honeymoon, so plan at least five days. Couples who prefer a shorter flight often choose the ",
+      {
+        "text": "4-day Bali romantic escape with a private pool villa",
+        "href": "/tours/indonesia/bali/4-day-romantic-escape-pool-villa/"
+      },
+      " instead, and our ",
+      {
+        "text": "honeymoon destination ideas for Malaysian couples",
+        "href": "/honeymoon-holiday-guide-2026/"
+      },
+      " cover more options."
     ],
     "highlights": [
       {
@@ -63,7 +73,14 @@
       {
         "icon": "food",
         "title": "Island Life and Practical Tips",
-        "body": "English and French are widely understood, and the island's small size makes day trips easy, which gives you more freedom while planning your Mauritius honeymoon around any coast.",
+        "body": [
+          "English and French are widely understood, and the island’s small size makes day trips easy. Resorts on any of the four coasts sit close to the main excursions, so ",
+          {
+            "text": "choosing the right Mauritius coast for your honeymoon",
+            "href": "/tours/mauritius/mauritius-honeymoon-travel-guide-2026/"
+          },
+          " comes down to atmosphere rather than access."
+        ],
         "image": "/images/guides/caudan-waterfront.jpg",
         "places": [
           "Local Cuisine",
@@ -129,7 +146,7 @@
         "months": "December to April",
         "badge": "Warmer Sea",
         "badgeColor": "blue",
-        "description": "Warmer and more humid, with a higher chance of cyclones from January to April.",
+        "description": "Warmer and more humid, with a higher chance of cyclones, mostly from January to March.",
         "icon": "rain"
       }
     ]
@@ -161,7 +178,71 @@
     "heading": "Mauritius Honeymoon Packages",
     "subheading": "Your price is calculated from your travel dates, resort category and number of nights. You receive a written quote showing inclusions and cancellation terms before you pay.",
     "ctaNote": "Every Mauritius honeymoon is planned around your dates, budget and pace.",
-    "items": []
+    "items": [],
+    "tables": [
+      {
+        "heading": "What decides your Mauritius honeymoon price",
+        "headers": [
+          "Factor",
+          "How it changes your quote"
+        ],
+        "rows": [
+          [
+            "Resort category",
+            "3-star is the budget-friendly option, 4-star gives the best value for comfort and 5-star is the premium stay"
+          ],
+          [
+            "Room and board",
+            "Beachfront or overwater villas cost more than standard rooms, and all-inclusive or half-board plans change the total"
+          ],
+          [
+            "Number of nights",
+            "5, 7 or 10+ days, as in the package styles below"
+          ],
+          [
+            "Travel dates",
+            "May to November is cooler and drier, while December to April is hotter and wetter, and popular resorts fill fast around Malaysia’s wedding seasons"
+          ]
+        ]
+      },
+      {
+        "heading": "Mauritius honeymoon package styles",
+        "headers": [
+          "Package style",
+          "Trip length",
+          "Best for",
+          "Usually includes"
+        ],
+        "rows": [
+          [
+            "Short honeymoon escape",
+            "5 days",
+            "Couples with limited leave",
+            "Resort stay, airport transfers, one honeymoon experience such as a private dinner or spa session"
+          ],
+          [
+            "Classic honeymoon",
+            "7 days",
+            "Most couples, a mix of beach days and excursions",
+            "Resort stay, airport transfers, an Île aux Cerfs or catamaran day, a Chamarel and south coast day, spa and private dining"
+          ],
+          [
+            "Extended island honeymoon",
+            "10+ days",
+            "Couples who want to see two coasts",
+            "Stays split across two coasts and a wider mix of excursions"
+          ]
+        ]
+      }
+    ],
+    "tablesNote": [
+      "Send your dates, number of nights and preferred resort category and the team will prepare a ",
+      {
+        "text": "free, personalised Mauritius quote",
+        "href": "/contact-us/#free-quote"
+      },
+      ", with flights from Kuala Lumpur quoted alongside if you want them."
+    ]
   },
   "whyBook": {
     "sectionLabel": "Why Dhesu",
@@ -223,15 +304,21 @@
           ]
         ]
       },
+      "tableNote": "The pace is deliberately relaxed, with more resort time than excursions.",
+      "listsHeading": "What's Included",
       "included": [
         "Accommodation in your chosen resort category",
         "Airport transfers",
         "Selected honeymoon experiences, such as a private dinner, spa treatment or excursion",
         "A flexible itinerary"
       ],
-      "intro": "What's Included",
+      "notIncluded": [
+        "International flights (can be quoted alongside your package)",
+        "Meals outside your chosen board basis, since half-board and all-inclusive plans change the total"
+      ],
       "note": "Mauritius Honeymoon Package Price: your price is calculated from your travel dates, resort category and number of nights. You receive a written quote showing inclusions and cancellation terms before you pay.",
-      "whatsappLabel": "Get Today's Price"
+      "whatsappLabel": "Get a Free Mauritius Quote",
+      "whatsappPackage": "Mauritius honeymoon"
     }
   ],
   "faq": {
@@ -277,6 +364,30 @@
       {
         "question": "How early should we book our honeymoon?",
         "answer": "Book several months ahead, especially around peak wedding season, because popular Mauritius resorts fill quickly."
+      },
+      {
+        "question": "Do Malaysians need a visa for Mauritius?",
+        "answer": "Malaysian passport holders can currently visit Mauritius for tourism without a visa for up to 90 days. You need a valid passport and proof of a return or onward ticket. Rules can change, so check the latest entry requirements before you fly."
+      },
+      {
+        "question": "Are flights included in the Mauritius honeymoon package?",
+        "answer": "No. The package covers your resort stay, airport transfers and selected honeymoon experiences. Flights from Kuala Lumpur can be quoted alongside, and the journey takes around 8 to 9 hours."
+      },
+      {
+        "question": "Can we combine Mauritius with another country for our honeymoon?",
+        "answer": [
+          "Yes, and many couples do because the flight to Mauritius is already long. Bali is the usual shorter-flight alternative, and the ",
+          {
+            "text": "4-day Bali romantic escape with a private pool villa",
+            "href": "/tours/indonesia/bali/4-day-romantic-escape-pool-villa/"
+          },
+          " shows what a combination could look like. Send a ",
+          {
+            "text": "custom itinerary request",
+            "href": "/custom-itinerary-request/"
+          },
+          " with your dates and we will build it."
+        ]
       }
     ]
   }

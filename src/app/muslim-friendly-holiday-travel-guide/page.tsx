@@ -29,9 +29,9 @@ const HEADLINE =
 const HERO_IMAGE = "/images/tour-types/mosque-night-istanbul.jpg";
 
 // datePublished is when this page was first committed; dateModified is the
-// DHE-501 copy going live.
+// DHE-601 copy going live.
 const DATE_PUBLISHED = "2026-09-03T14:46:05+07:00";
-const DATE_MODIFIED = "2026-12-12T00:00:00+08:00";
+const DATE_MODIFIED = "2026-12-19T00:00:00+08:00";
 
 // The handover asks for the same title and description on og: and twitter:.
 export const metadata: Metadata = {
@@ -79,7 +79,8 @@ const packages: MuslimFriendlyPackage[] = [
     packageHref: "/tours/india/north-india/5-day-golden-triangle-muslim/",
     days: "5D/4N",
     price: "1,388",
-    muslimFriendly: "Halal meals included, Taj Mahal sunrise, Old Delhi near Jama Masjid",
+    muslimFriendly:
+      "Daily halal breakfast and halal meals arranged at each stop, Jama Masjid and the great mosque at Fatehpur Sikri on the route, Taj Mahal sunrise",
   },
   {
     name: "4D Kashmir Super Saver",
@@ -87,7 +88,7 @@ const packages: MuslimFriendlyPackage[] = [
     days: "4D/3N",
     price: "1,088",
     muslimFriendly:
-      "Dal Lake houseboat night, breakfast and dinner included, halal food and prayer facilities easy to find in a Muslim-majority region",
+      "Dal Lake houseboat night, daily breakfast, a visit to Jamia Masjid in Srinagar’s old city, and halal food and prayer facilities that are easy to find in a Muslim-majority region",
   },
   {
     name: "3 Days Bali Super Saver",
@@ -125,7 +126,7 @@ const faqs: LinkedFaq[] = [
   {
     question: "Are halal meals available on these tours?",
     answer: [
-      "Halal dining is planned around each destination, but the meals included in the price differ by package. Check the inclusions and tell us your dietary needs before booking.",
+      "Yes. Halal dining is planned for every package, but the meals included in the price differ. The Golden Triangle includes daily halal breakfast and arranged halal meals at each stop, Sri Lanka adds halal lunches on Days 2 and 3, and Nepal comes with a list of verified halal restaurants for lunch and dinner. Kashmir is a Muslim-majority region where halal food is easy to find, Bali meals are arranged on request, and Sabah meals are halal as standard. Lunches and dinners not listed in a package are paid separately, so tell us your dietary needs before booking.",
     ],
   },
   {
@@ -168,6 +169,24 @@ const faqs: LinkedFaq[] = [
     question: "When should we book a Muslim-friendly holiday?",
     answer: [
       "Book 6 to 8 weeks ahead where possible, especially for school holidays and Hari Raya, when flights and hotels fill early.",
+    ],
+  },
+  {
+    question: "Can we travel in December 2026 or early 2027?",
+    answer: [
+      "Subject to availability, yes. The Golden Triangle, Kashmir and Sri Lanka packages are private tours with daily departures, so there is no fixed group date to wait for. Year-end is the busiest period and flights and hotels fill early, so send your dates, group size and any halal or prayer needs and the team will confirm availability and the rate for your dates.",
+    ],
+  },
+  {
+    question: "Do I need a visa for these destinations?",
+    answer: [
+      "Yes for Nepal, Sri Lanka and India. Nepal offers a visa on arrival at Kathmandu airport (USD 30 for 15 days), Sri Lanka needs an ETA applied for online (currently free for Malaysians for a 30-day tourist visa), and India needs an e-Visa applied for online. India currently offers Malaysians a free 30-day e-Tourist visa confirmed until 31 December 2026. Visa fees are not included in package prices, and we guide you through the documents.",
+    ],
+  },
+  {
+    question: "Is the Muslim-friendly Golden Triangle different from the standard tour?",
+    answer: [
+      "It follows the same Delhi, Agra and Jaipur route from RM1,388 per person, with daily halal breakfast, halal meal arrangements at each stop, prayer times built into the schedule, and visits to Jama Masjid in Delhi and the great mosque at Fatehpur Sikri.",
     ],
   },
 ];

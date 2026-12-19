@@ -10,6 +10,7 @@ import Button from "@/src/components/Button";
 import CtaSection from "@/src/components/CtaSection";
 import LinkedFaqSection from "@/src/components/LinkedFaqSection";
 import LinkedText from "@/src/components/LinkedText";
+import { DataTable } from "@/src/data/guides/primitives";
 import type { FaqPart, LinkedFaq } from "@/src/data/linkedFaq";
 
 /** One row of the DHE-102 package table. */
@@ -85,6 +86,127 @@ const travellerGroups: { lead: string; text: FaqPart[] }[] = [
       " can use the same routes.",
     ],
   },
+];
+
+const destinationCards: {
+  title: string;
+  itinerary: string;
+  included: string;
+  halal: string;
+  /** Closing sentence with a link (DHE-601). */
+  more?: FaqPart[];
+}[] = [
+  {
+    title: "Nepal: 6 days, from RM2,088",
+    itinerary: "This Muslim-friendly Nepal tour covers Kathmandu, Bhaktapur, Nagarkot and Pokhara, with a Himalayan sunrise and a boat ride on Phewa Lake.",
+    included: "5 hotel nights, breakfast, private vehicle, Muslim-aware guide, airport transfers and a halal restaurant list.",
+    halal: "Thamel and Lazimpat have halal kitchens, and you receive prayer times and the nearest masjid for each stay.",
+  },
+  {
+    title: "Sri Lanka: 4 days, from RM1,288",
+    itinerary: "Families get Colombo, Pinnawala, Kandy and the tea country in one 4 day Sri Lanka holiday.",
+    included: "3 hotel nights, breakfast, halal lunches on Days 2 and 3, private tour and airport transfers.",
+    halal: "Halal food is easy to find in Colombo and Kandy, and your guide plans around prayer times.",
+  },
+  {
+    title: "India Golden Triangle: 5 days, from RM1,388",
+    itinerary: "The Delhi, Agra and Jaipur route with halal meals takes in Old Delhi, the Taj Mahal at sunrise and the Pink City.",
+    included: "Hotel, breakfast, private vehicle with driver guide, airport transfers and halal meals.",
+    halal: "Old Delhi around Jama Masjid has many halal eateries.",
+    more: [
+      "The same route is also sold as the standard ",
+      { text: "5 Days Golden Triangle", href: "/tours/india/north-india/5-day-golden-triangle/" },
+      " from RM1,388 for travellers who do not need the Muslim-friendly arrangements.",
+    ],
+  },
+  {
+    title: "Kashmir: 4 days, from RM1,088",
+    itinerary: "Enjoy Srinagar, the Mughal Gardens and a shikara ride during a Kashmir break with a Dal Lake houseboat night.",
+    included: "Hotel and houseboat stay, breakfast, private vehicle and airport transfers.",
+    halal: "Kashmir is a Muslim-majority region, so halal food and prayer spaces are easy to find.",
+    more: [
+      "Kashmir is also a snow destination from December to February, and the longer ",
+      { text: "Kashmir tour packages from Malaysia", href: "/tours/india/kashmir/" },
+      " add overnight stays in Gulmarg and Pahalgam.",
+    ],
+  },
+  {
+    title: "Bali: from RM398",
+    itinerary: "The 3-day option among our private Bali packages covers Uluwatu, a Kecak dance, Jimbaran seafood and the Tegalalang rice terraces.",
+    included: "Private driver guide, vehicle, entrance fees and transfers.",
+    halal: "Halal meals can be arranged on request, with flexible stops for solat.",
+  },
+  {
+    title: "Sabah: from RM498",
+    itinerary: "Our shortest Sabah holiday from Kota Kinabalu includes the Bongawan River cruise, fireflies and Sky Mirror Beach.",
+    included: "Private driver guide, vehicle, entrance fees, park permits and boat transfers in the itinerary.",
+    halal: "Halal meals are standard, and mosques are easy to reach.",
+  },
+];
+
+// DHE-601: what each package covers for halal food and prayer.
+const halalSupport: { name: string; href: string; meals: string; prayer: string }[] = [
+  {
+    name: "6 Days Best of Nepal (Muslim Friendly)",
+    href: "/tours/nepal/kathmandu-pokhara/6-day-muslim-friendly/",
+    meals:
+      "Daily breakfast, plus a list of verified halal restaurants for lunch and dinner at every stop",
+    prayer:
+      "Prayer times and qiblat guidance for your dates, prayer breaks built into each day, nearest masjid listed for each hotel",
+  },
+  {
+    name: "4 Days Beautiful Sri Lanka (Muslim Friendly)",
+    href: "/tours/sri-lanka/nuwara-eliya/4-day-muslim-friendly/",
+    meals: "Halal lunches included on Days 2 and 3, halal dinner options near the Colombo hotel",
+    prayer: "Prayer times in the daily schedule, a stop near Colombo’s Jami Ul-Alfar Mosque",
+  },
+  {
+    name: "5 Days Golden Triangle (Muslim Friendly)",
+    href: "/tours/india/north-india/5-day-golden-triangle-muslim/",
+    meals:
+      "Daily halal breakfast and halal meals arranged at each stop in Delhi, Agra and Jaipur, with other lunches and dinners paid separately unless stated",
+    prayer:
+      "Schedule respects prayer times, Jama Masjid in Delhi and the great mosque at Fatehpur Sikri on the route",
+  },
+  {
+    name: "4 Days Kashmir Super Saver",
+    href: "/tours/india/kashmir/4-day-super-saver/",
+    meals:
+      "Daily breakfast, with halal food easy to find in a Muslim-majority region and other meals paid separately",
+    prayer: "Prayer facilities easy to find, Jamia Masjid visit in Srinagar’s old city",
+  },
+  {
+    name: "3 Days Bali Super Saver",
+    href: "/tours/indonesia/bali/3-day-super-saver/",
+    meals: "Halal meals arranged on request",
+    prayer: "Flexible stops for solat with your private driver guide",
+  },
+  {
+    name: "Sabah Getaways",
+    href: "/tours/malaysia/sabah/",
+    meals: "Halal meals standard",
+    prayer: "Mosques easy to reach",
+  },
+];
+
+// DHE-601: visa needs by destination. The Sri Lanka cost follows eta.gov.lk
+// (checked 19 Dec 2026): Malaysians pay no ETA fee since 25 May 2026.
+const VISA_ROWS = [
+  [
+    "Nepal",
+    "Visa on arrival at Kathmandu airport",
+    "USD 30 for 15 days, as listed on the package page, so confirm before you fly",
+  ],
+  [
+    "Sri Lanka",
+    "Electronic Travel Authorisation (ETA), applied for online at eta.gov.lk before travel",
+    "Currently free for Malaysians for a 30-day tourist visa, so check eta.gov.lk before you apply",
+  ],
+  [
+    "India (Golden Triangle and Kashmir)",
+    "e-Visa applied for online before departure",
+    "Free 30-day double-entry e-Tourist visa, currently confirmed until 31 December 2026, so check the fee for travel from 1 January 2027",
+  ],
 ];
 
 const whyReasons: { lead: string; text: string }[] = [
@@ -204,12 +326,19 @@ export default function MuslimFriendlyContent({
       <section className="pt-12 lg:pt-16 bg-white">
         <div className="max-w-6xl mx-auto px-6 lg:px-12">
           <p className={`${BODY} max-w-3xl`}>
-            At Dhesu Travel (MOTAC Licence KKKP 1439, operating from Kuala Lumpur since 1988), we
-            design Muslim-friendly tour packages from Malaysia across South and Southeast Asia.
-            Whether you are planning a family escape to Kashmir, a scenic highland rail journey in
-            Sri Lanka, a private villa retreat in Bali, or a nature getaway in Sabah, every
-            itinerary is built around arranged halal meals, realistic Solat intervals, and
-            experienced local guides.
+            Every package runs as a private tour, and the Golden Triangle, Kashmir and Sri Lanka
+            packages depart daily with no minimum group, so you choose your own dates. Starting
+            prices are valid for travel through 31 March 2027, excluding peak school holiday, Hari
+            Raya and year-end surcharges. Flights and hotels for Hari Raya and the year-end school
+            holidays fill up first, which is why the{" "}
+            <Link href="/raya-holiday-travel-deals-2026/" className={INLINE_LINK}>
+              Raya holiday packages from Malaysia
+            </Link>{" "}
+            and{" "}
+            <Link href="/year-end-holiday-travel-deals-2026/" className={INLINE_LINK}>
+              year-end holiday travel deals
+            </Link>{" "}
+            are best booked 6 to 8 weeks ahead.
           </p>
         </div>
       </section>
@@ -271,6 +400,25 @@ export default function MuslimFriendlyContent({
         </p>
       </Section>
 
+      {/* ── HALAL AND PRAYER SUPPORT (DHE-601) ────────────────────────────── */}
+      <Section
+        label="Halal and Prayer"
+        heading="Halal Food and Prayer Support by Package"
+        className="bg-white pt-0 lg:pt-0"
+      >
+        <DataTable
+          headers={["Package", "Halal meals", "Prayer and mosques"]}
+          widths={["w-1/4"]}
+          rows={halalSupport.map((row) => [
+            <Link key={row.href} href={row.href} className={INLINE_LINK}>
+              {row.name}
+            </Link>,
+            row.meals,
+            row.prayer,
+          ])}
+        />
+      </Section>
+
       {/* ── FAMILIES, COUPLES AND GROUPS ──────────────────────────────────── */}
       <Section
         heading="Muslim Holiday Package for Families, Couples and Groups"
@@ -306,44 +454,7 @@ export default function MuslimFriendlyContent({
           />
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {[
-            {
-              title: "Nepal: 6 days, from RM2,088",
-              itinerary: "This Muslim-friendly Nepal tour covers Kathmandu, Bhaktapur, Nagarkot and Pokhara, with a Himalayan sunrise and a boat ride on Phewa Lake.",
-              included: "5 hotel nights, breakfast, private vehicle, Muslim-aware guide, airport transfers and a halal restaurant list.",
-              halal: "Thamel and Lazimpat have halal kitchens, and you receive prayer times and the nearest masjid for each stay.",
-            },
-            {
-              title: "Sri Lanka: 4 days, from RM1,288",
-              itinerary: "Families get Colombo, Pinnawala, Kandy and the tea country in one 4 day Sri Lanka holiday.",
-              included: "3 hotel nights, breakfast, halal lunches on Days 2 and 3, private tour and airport transfers.",
-              halal: "Halal food is easy to find in Colombo and Kandy, and your guide plans around prayer times.",
-            },
-            {
-              title: "India Golden Triangle: 5 days, from RM1,388",
-              itinerary: "The Delhi, Agra and Jaipur route with halal meals takes in Old Delhi, the Taj Mahal at sunrise and the Pink City.",
-              included: "Hotel, breakfast, private vehicle with driver guide, airport transfers and halal meals.",
-              halal: "Old Delhi around Jama Masjid has many halal eateries.",
-            },
-            {
-              title: "Kashmir: 4 days, from RM1,088",
-              itinerary: "Enjoy Srinagar, the Mughal Gardens and a shikara ride during a Kashmir break with a Dal Lake houseboat night.",
-              included: "Hotel and houseboat stay, breakfast, private vehicle and airport transfers.",
-              halal: "Kashmir is a Muslim-majority region, so halal food and prayer spaces are easy to find.",
-            },
-            {
-              title: "Bali: from RM398",
-              itinerary: "The 3-day option among our private Bali packages covers Uluwatu, a Kecak dance, Jimbaran seafood and the Tegalalang rice terraces.",
-              included: "Private driver guide, vehicle, entrance fees and transfers.",
-              halal: "Halal meals can be arranged on request, with flexible stops for solat.",
-            },
-            {
-              title: "Sabah: from RM498",
-              itinerary: "Our shortest Sabah holiday from Kota Kinabalu includes the Bongawan River cruise, fireflies and Sky Mirror Beach.",
-              included: "Private driver guide, vehicle, entrance fees, park permits and boat transfers in the itinerary.",
-              halal: "Halal meals are standard, and mosques are easy to reach.",
-            },
-          ].map((dest) => (
+          {destinationCards.map((dest) => (
             <div key={dest.title} className="rounded-2xl border border-gray-200 bg-white p-6">
               <h3 className="font-primary font-bold text-teal-navy text-lg leading-snug mb-3">
                 {dest.title}
@@ -351,11 +462,20 @@ export default function MuslimFriendlyContent({
               <p className={`${BODY} mb-3`}><strong>Itinerary:</strong> {dest.itinerary}</p>
               <p className={`${BODY} mb-3`}><strong>Included:</strong> {dest.included}</p>
               <p className={BODY}><strong>Halal and prayer:</strong> {dest.halal}</p>
+              {dest.more && (
+                <p className={`${BODY} mt-3`}>
+                  <LinkedText parts={dest.more} />
+                </p>
+              )}
             </div>
           ))}
         </div>
         <div className="mt-10">
-          <a href={whatsappHref("tours")} target="_blank" rel="noopener noreferrer">
+          <a
+            href={whatsappHref("tours", "Package: Muslim-friendly tour packages.")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Button variant="light" showArrow size="lg">Plan My Muslim-Friendly Trip</Button>
           </a>
         </div>
@@ -403,6 +523,23 @@ export default function MuslimFriendlyContent({
           </motion.div>
         </div>
       </section>
+
+      {/* ── VISAS (DHE-601) ───────────────────────────────────────────────── */}
+      <Section
+        label="Visas"
+        heading="Visa Requirements for Muslim-Friendly Tours from Malaysia"
+        className="bg-white pt-0 lg:pt-0"
+      >
+        <DataTable
+          headers={["Destination", "What Malaysians need", "Cost"]}
+          widths={["w-1/4"]}
+          rows={VISA_ROWS}
+        />
+        <p className={`${BODY} max-w-3xl mt-6`}>
+          Visa fees are not included in package prices, and the Dhesu team guides you through the
+          documents with every booking.
+        </p>
+      </Section>
 
       {/* ── FAQ ───────────────────────────────────────────────────────────── */}
       <LinkedFaqSection faqs={faqs} heading="Frequently Asked Questions" />
