@@ -15,7 +15,7 @@ const packages: [string, string, string, string, string][] = [
   ["11 Days Buddhist Pilgrimage", "/tours/india/north-india/11-day-buddhist-pilgrimage/", "Pilgrims", "Buddhist sites across North India", "RM4,688"],
   ["3 Days Varanasi Ganga Aarti", "/tours/india/north-india/3-day-varanasi-ganga-aarti/", "Spiritual short break", "Dawn boat ride, evening Ganga Aarti", "RM698"],
   ["3 Days Amritsar", "/tours/india/north-india/3-day-amritsar-golden-temple/", "Culture and faith", "Golden Temple, Wagah Border", "RM398"],
-  ["3 Days Chennai Super Saver", "/tours/india/south-india/3-day-chennai-super-saver/", "Budget city break", "Chennai, Mahabalipuram temples", "RM398"],
+  ["3 Days Chennai Super Saver", "/tours/india/south-india/3-day-chennai-super-saver/", "Budget city break", "Kapaleeshwarar Temple, Marina Beach, T Nagar shopping", "RM398"],
   ["3 Days Bangalore Highlights", "/tours/india/south-india/3-day-bangalore-highlights/", "Easy first trip", "Lalbagh, Bangalore Palace, Tipu Sultan Fort", "RM498"],
   ["3 Days Hyderabad Heritage", "/tours/india/south-india/3-day-hyderabad-heritage/", "Food and history", "Charminar, Golconda Fort", "RM498"],
   ["3 Days Shirdi Pilgrimage", "/tours/india/west-india/3-day-shirdi-pilgrimage/", "Devotional trip", "Sai Baba Temple, Shani Shingnapur", "RM588"],

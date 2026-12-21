@@ -111,7 +111,7 @@ const destinationCards: {
   {
     title: "India Golden Triangle: 5 days, from RM1,388",
     itinerary: "The Delhi, Agra and Jaipur route with halal meals takes in Old Delhi, the Taj Mahal at sunrise and the Pink City.",
-    included: "Hotel, breakfast, private vehicle with driver guide, airport transfers and halal meals.",
+    included: "Hotel, private vehicle with driver guide and airport transfers. Daily halal breakfast and halal meals arranged at each stop.",
     halal: "Old Delhi around Jama Masjid has many halal eateries.",
     more: [
       "The same route is also sold as the standard ",
@@ -200,7 +200,7 @@ const VISA_ROWS = [
   [
     "Sri Lanka",
     "Electronic Travel Authorisation (ETA), applied for online at eta.gov.lk before travel",
-    "Currently free for Malaysians for a 30-day tourist visa, so check eta.gov.lk before you apply",
+    "The 30-day tourist ETA is currently free for Malaysians and is applied for online at eta.gov.lk",
   ],
   [
     "India (Golden Triangle and Kashmir)",
@@ -302,7 +302,7 @@ export default function MuslimFriendlyContent({
             </Link>{" "}
             to the{" "}
             <Link href="/tours/india/north-india/5-day-golden-triangle-muslim/" className={HERO_LINK}>
-              Golden Triangle with halal meals included
+              Golden Triangle with daily halal breakfast and halal meals arranged at each stop
             </Link>
             , a{" "}
             <Link href="/tours/india/kashmir/4-day-super-saver/" className={HERO_LINK}>

@@ -180,7 +180,7 @@ const faqs: LinkedFaq[] = [
   {
     question: "Do I need a visa for these destinations?",
     answer: [
-      "Yes for Nepal, Sri Lanka and India. Nepal offers a visa on arrival at Kathmandu airport (USD 30 for 15 days), Sri Lanka needs an ETA applied for online (currently free for Malaysians for a 30-day tourist visa), and India needs an e-Visa applied for online. India currently offers Malaysians a free 30-day e-Tourist visa confirmed until 31 December 2026. Visa fees are not included in package prices, and we guide you through the documents.",
+      "Yes for Nepal, Sri Lanka and India. Nepal offers a visa on arrival at Kathmandu airport (USD 30 for 15 days), Sri Lanka needs an ETA (the 30-day tourist ETA is currently free for Malaysians and is applied for online at eta.gov.lk), and India needs an e-Visa applied for online. India currently offers Malaysians a free 30-day e-Tourist visa confirmed until 31 December 2026. Visa fees are not included in package prices, and we guide you through the documents.",
     ],
   },
   {
